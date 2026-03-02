@@ -80,5 +80,5 @@ Se realizó un proceso completo de **ETL (Extracción, Transformación y Carga)*
    git clone https://github.com/YizGallego/telecomx-churn-analysis-parte2.git
 
 📌 Autor
-Proyecto desarrollado por Yizney Gallego Valencia como parte del Challenge Telecom X – Análisis de Evasión de Clientes.
+Proyecto desarrollado por Daniel Esteban Pino Marín como parte del Challenge Telecom X – Análisis de Evasión de Clientes.
 
